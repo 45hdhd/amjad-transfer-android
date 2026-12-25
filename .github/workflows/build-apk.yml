@@ -19,6 +19,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Unzip project archive
+        run: unzip -o AMJAD-TRANSFER-android.zip
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
